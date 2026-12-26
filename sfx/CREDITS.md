@@ -1,5 +1,8 @@
 # SFX Credits & License
 
+## 직접 합성 (2026-12-25)
+`tap` `march` `recruit` `forge` `relic` `alarm` — `scripts/gen-ui-sfx.py`로 계산해 만들었다. 외부 음원을 쓰지 않아 표기 의무가 없다.
+
 ## Kenney (www.kenney.nl) — CC0 1.0
 아래 표의 파일. Impact Sounds 1.0, RPG Audio, Interface Sounds 팩에서 이름만 바꿔 가져왔다(가공 없음).
 저작권 표기 의무는 없다. 받은 날짜: 2026-12-02.
